@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact | Creative Growth Studio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html">Creative Growth Studio</a><button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button><nav class="nav" id="navMenu"><a href="index.html">Home</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="about.html">About</a><a href="contact.html" class="nav-cta">Contact</a><button id="themeToggle" class="theme-btn" aria-label="Toggle theme">🌙</button></nav></div></header>
+    <main class="section container">
+      <h1>Contact Us</h1>
+      <p>Call, WhatsApp or fill out this form. We usually respond within 2 working hours.</p>
+
+      <div class="cards cards-2">
+        <article class="card">
+          <h3>Direct Contact</h3>
+          <p>📞 Phone: <a href="tel:+918003008004">+91 8003008004</a></p>
+          <p>💬 WhatsApp: <a href="https://wa.me/918003008004" target="_blank" rel="noopener">+91 8003008004</a></p>
+          <p>✉️ Email: <a href="mailto:ishar.sarma@gmail.com">ishar.sarma@gmail.com</a></p>
+          <p>📍 Address: Madari Industrial Area, Udaipur</p>
+        </article>
+
+        <form id="contactForm" class="form" action="mailto:ishar.sarma@gmail.com" method="post" enctype="text/plain">
+          <label>Full Name <input type="text" name="name" required minlength="3" /></label>
+          <label>Phone Number <input type="tel" name="phone" required pattern="[0-9]{10}" placeholder="10-digit mobile number" /></label>
+          <label>Email <input type="email" name="email" required /></label>
+          <label>Required Service
+            <select name="service" required>
+              <option value="">Select a service</option>
+              <option>Graphics Design</option>
+              <option>Website Design</option>
+              <option>Product Branding</option>
+              <option>Online and Offline Promotions</option>
+              <option>Website SEO</option>
+              <option>Social Media Marketing</option>
+            </select>
+          </label>
+          <label>Message <textarea name="message" rows="5" required></textarea></label>
+          <button type="submit" class="btn">Send Enquiry</button>
+          <p id="formFeedback" class="feedback"></p>
+        </form>
+      </div>
+
+      <section class="map-section">
+        <h2>Find Us on Map</h2>
+        <iframe
+          title="Map location for Madari Industrial Area Udaipur"
+          src="https://www.google.com/maps?q=Madari+Industrial+Area+Udaipur&output=embed"
+          loading="lazy"
+        ></iframe>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p class="copyright">© <span id="year"></span> Creative Growth Studio</p>
+    </footer>
+    <script src="script.js"></script>
+  </body>
+</html>

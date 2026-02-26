@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio | Creative Growth Studio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html">Creative Growth Studio</a><button class="menu-btn" id="menuBtn" aria-label="Open menu">☰</button><nav class="nav" id="navMenu"><a href="index.html">Home</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="about.html">About</a><a href="contact.html" class="nav-cta">Contact</a><button id="themeToggle" class="theme-btn" aria-label="Toggle theme">🌙</button></nav></div></header>
+    <main class="section container">
+      <h1>Our Portfolio (Sample Projects)</h1>
+      <p>Some recent and conceptual projects to showcase quality and style.</p>
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="branding">Branding</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+        <button class="filter-btn" data-filter="marketing">Marketing</button>
+      </div>
+      <div class="cards cards-3">
+        <article class="card portfolio-item" data-category="branding"><img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=900&q=80" alt="Brand kit" /><h3>Royal Spices Branding</h3><p>Identity, packaging and launch posters for FMCG startup.</p></article>
+        <article class="card portfolio-item" data-category="web"><img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=900&q=80" alt="Web project" /><h3>BlueStone Infra Website</h3><p>Modern website with enquiry pipeline and SEO setup.</p></article>
+        <article class="card portfolio-item" data-category="marketing"><img src="https://images.unsplash.com/photo-1551281044-8b8db78f5cbc?auto=format&fit=crop&w=900&q=80" alt="Marketing dashboard" /><h3>Urban Fashion Campaign</h3><p>Meta ads + influencer tie-up achieved 4.1x ROAS.</p></article>
+        <article class="card portfolio-item" data-category="web"><img src="https://images.unsplash.com/photo-1461749280684-dccba630e2f6?auto=format&fit=crop&w=900&q=80" alt="Website analytics" /><h3>Doctor Clinic Portal</h3><p>Booking website with local SEO and GMB optimization.</p></article>
+        <article class="card portfolio-item" data-category="branding"><img src="https://images.unsplash.com/photo-1542744094-24638eff58bb?auto=format&fit=crop&w=900&q=80" alt="Packaging layout" /><h3>Tea Blend Packaging</h3><p>Premium packaging concept with retail shelf branding.</p></article>
+        <article class="card portfolio-item" data-category="marketing"><img src="https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&w=900&q=80" alt="Campaign planning" /><h3>Education Lead Funnel</h3><p>Admissions campaign that reduced CPL by 37%.</p></article>
+      </div>
+    </main>
+    <footer class="footer"><p class="copyright">© <span id="year"></span> Creative Growth Studio</p></footer>
+    <script src="script.js"></script>
+  </body>
+</html>
