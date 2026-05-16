@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CityConnect Hub</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div>
+        <h1>CityConnect Hub</h1>
+        <p>City-wise services: Buy/Sell, Taxi, Food & Requirements</p>
+      </div>
+      <div class="auth-status" id="authStatus"></div>
+    </header>
+
+    <main class="container">
+      <section id="authSection" class="card">
+        <h2>Login / Sign Up</h2>
+        <form id="authForm" class="grid-form">
+          <label>
+            Name
+            <input type="text" id="name" placeholder="Your full name" />
+          </label>
+          <label>
+            Email
+            <input type="email" id="email" placeholder="you@example.com" required />
+          </label>
+          <label>
+            Password
+            <input type="password" id="password" placeholder="Min 6 characters" required />
+          </label>
+          <div class="row">
+            <button type="button" id="signupBtn">Sign Up</button>
+            <button type="button" id="loginBtn">Login</button>
+          </div>
+        </form>
+        <small>Demo note: credentials are stored locally in browser storage.</small>
+      </section>
+
+      <section id="citySection" class="card hidden">
+        <h2>Select Your City</h2>
+        <div class="city-grid" id="cityGrid"></div>
+      </section>
+
+      <section id="dashboardSection" class="card hidden">
+        <div class="row space-between">
+          <h2 id="dashboardTitle">City Dashboard</h2>
+          <button id="logoutBtn" class="secondary">Logout</button>
+        </div>
+
+        <nav class="tab-row" id="serviceTabs"></nav>
+
+        <div class="service-panel" id="panel-buy-sell">
+          <h3>Buy/Sell Requirements</h3>
+          <form class="grid-form" id="listingForm">
+            <label>
+              Type
+              <select id="listingType">
+                <option value="buy">Buy</option>
+                <option value="sell">Sell</option>
+              </select>
+            </label>
+            <label>
+              Category
+              <input type="text" id="listingCategory" placeholder="e.g. Furniture" required />
+            </label>
+            <label>
+              Details
+              <textarea id="listingDetails" placeholder="What do you need or offer?" required></textarea>
+            </label>
+            <button type="submit">Post Requirement</button>
+          </form>
+          <div id="listingFeed" class="feed"></div>
+        </div>
+
+        <div class="service-panel hidden" id="panel-taxi">
+          <h3>Book a Taxi</h3>
+          <form class="grid-form" id="taxiForm">
+            <label>
+              Pickup
+              <input type="text" id="pickup" required />
+            </label>
+            <label>
+              Drop
+              <input type="text" id="drop" required />
+            </label>
+            <label>
+              Time
+              <input type="datetime-local" id="taxiTime" required />
+            </label>
+            <button type="submit">Request Taxi</button>
+          </form>
+          <div id="taxiFeed" class="feed"></div>
+        </div>
+
+        <div class="service-panel hidden" id="panel-food">
+          <h3>Food Orders</h3>
+          <form class="grid-form" id="foodForm">
+            <label>
+              Restaurant
+              <input type="text" id="restaurant" required />
+            </label>
+            <label>
+              Dish
+              <input type="text" id="dish" required />
+            </label>
+            <label>
+              Quantity
+              <input type="number" id="qty" min="1" value="1" required />
+            </label>
+            <button type="submit">Place Food Order</button>
+          </form>
+          <div id="foodFeed" class="feed"></div>
+        </div>
+      </section>
+    </main>
+
+    <template id="itemTemplate">
+      <article class="feed-item">
+        <p class="meta"></p>
+        <p class="body"></p>
+      </article>
+    </template>
+
+    <script src="app.js"></script>
+  </body>
+</html>
